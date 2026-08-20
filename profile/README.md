@@ -19,15 +19,20 @@ We build the plugins, backend infrastructure, and developer tooling behind our M
 
 Website: [blueva.net](https://blueva.net)
 
-## Open Source Repositories
+## Main Repositories
 
-| | |
-|---|---|
-| [**BlueArcade_Modules**](https://github.com/BluevaDevelopment/BlueArcade_Modules) | Universal `.bamodule` modules for BlueArcade: sandboxed, Lua-scripted, cross-platform minigame modules |
-| [**BlueFoundation**](https://github.com/BluevaDevelopment/BlueFoundation) | Lightweight API foundation shared across our Minecraft plugins |
-| [**BlueLuaK**](https://github.com/BluevaDevelopment/BlueLuaK) | A Kotlin Multiplatform implementation of an embeddable Lua 5.2 runtime |
-| [**BlueCore**](https://github.com/BluevaDevelopment/BlueCore) | Foundational server plugin: MOTD, titles, action bar, tab list, scoreboard, warps, chat utilities, and other core server-management tools |
+**[BlueArcade_Modules](https://github.com/BluevaDevelopment/BlueArcade_Modules)**
+Universal `.bamodule` modules for BlueArcade: sandboxed, Lua scripted, cross platform minigame modules.
+
+**[BlueFoundation](https://github.com/BluevaDevelopment/BlueFoundation)**
+Lightweight API foundation shared across our Minecraft plugins.
+
+**[BlueLuaK](https://github.com/BluevaDevelopment/BlueLuaK)**
+A Kotlin Multiplatform implementation of an embeddable Lua 5.2 runtime.
+
+**[BlueCore](https://github.com/BluevaDevelopment/BlueCore)**
+Foundational server plugin: MOTD, titles, action bar, tab list, scoreboard, warps, chat utilities, and other core server management tools.
 
 ## License
 
-Each repository ships its own license — check the individual repo for details.
+Each repository ships its own license. Check the individual repo for details.
