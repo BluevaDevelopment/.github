@@ -1,12 +1,30 @@
-## Hi there 👋
+<p align="center">
+  <img src="blueva-logo.png" alt="Blueva" width="360">
+</p>
 
-<!--
+<h2 align="center">Blueva</h2>
 
-**Here are some ideas to get you started:**
+<p align="center">
+  <strong>Minecraft server software, plugins, and tooling.</strong>
+</p>
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+<p align="center">
+  <img alt="Website" src="https://img.shields.io/badge/blueva.net-1E7FE0">
+</p>
+
+We build the plugins, backend infrastructure, and developer tooling behind our Minecraft network, and open-source the reusable parts along the way.
+
+Website: [blueva.net](https://blueva.net)
+
+## Open Source Repositories
+
+| | |
+|---|---|
+| [**BlueCore**](https://github.com/BluevaDevelopment/BlueCore) | Foundational server plugin: MOTD, titles, action bar, tab list, scoreboard, warps, chat utilities, and other core server-management tools |
+| [**BlueFoundation**](https://github.com/BluevaDevelopment/BlueFoundation) | Lightweight API foundation shared across our Minecraft plugins |
+| [**BlueLuaK**](https://github.com/BluevaDevelopment/BlueLuaK) | A Kotlin Multiplatform implementation of an embeddable Lua 5.2 runtime |
+| [**BlueArcade_Modules**](https://github.com/BluevaDevelopment/BlueArcade_Modules) | Universal `.bamodule` modules for BlueArcade: sandboxed, Lua-scripted, cross-platform minigame modules |
+
+## License
+
+Each repository ships its own license — check the individual repo for details.
